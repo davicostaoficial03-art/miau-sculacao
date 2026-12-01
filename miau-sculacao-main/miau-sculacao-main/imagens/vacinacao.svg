@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 210" role="img" aria-labelledby="title desc">
+<title id="title">Vacinação</title><desc id="desc">Ilustração vetorial de um cão simpático com símbolo relacionado a vacinação.</desc>
+<rect width="320" height="210" rx="18" fill="#FFF0D8"/>
+<circle cx="112" cy="112" r="66" fill="#FFFFFF" opacity=".55"/>
+<path d="M71 82 Q44 53 52 105 Q55 137 80 139" fill="#A86F42"/><path d="M137 82 Q164 53 156 105 Q153 137 128 139" fill="#A86F42"/>
+<ellipse cx="105" cy="111" rx="48" ry="51" fill="#D99B62"/>
+<ellipse cx="87" cy="108" rx="5" ry="7" fill="#4C3528"/><ellipse cx="123" cy="108" rx="5" ry="7" fill="#4C3528"/>
+<ellipse cx="105" cy="126" rx="22" ry="16" fill="#F8E7D7"/><ellipse cx="105" cy="121" rx="7" ry="5" fill="#4C3528"/>
+<path d="M95 135 Q105 144 115 135" fill="none" stroke="#4C3528" stroke-width="3" stroke-linecap="round"/>
+<path d="M185 86 L213 96 V119 C213 139 198 151 185 157 C172 151 157 139 157 119 V96 Z" fill="#FFFFFF" stroke="#3F9690" stroke-width="5"/><path d="M173 120 L182 129 L198 109" fill="none" stroke="#3F9690" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="160" y="188" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#795027">CUIDADO E BEM-ESTAR</text>
+</svg>
